@@ -9,7 +9,7 @@ helm repo add signoz https://charts.signoz.io
 helm show values signoz/signoz > signoz-values.yaml
 ```
 
-edit `global.clusterDomain` and `global.clusterName` to <Your-cluster-name>
+edit `global.clusterDomain` and `global.clusterName` to `Your-cluster-name`
 
 
 ```bash
